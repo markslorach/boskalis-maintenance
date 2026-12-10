@@ -35,6 +35,10 @@ The project began with a photograph of the whiteboard the team used to track equ
 * **User onboarding** - Better Auth handles user accounts, while password-setup emails are built with React Email and sent through Resend.
 * **Monitoring** - Client and server errors are captured using Sentry-compatible monitoring.
 
+## How it runs
+
+The production application is self-hosted with Docker and Coolify on a VPS and is in daily use.
+
 ## Tech Stack
 
 * **Application:** Next.js 16, React 19, TypeScript, Tailwind CSS 4, shadcn/ui and Radix UI
@@ -45,4 +49,8 @@ The project began with a photograph of the whiteboard the team used to track equ
 
 ![Boskalis Equipment Maintenance Dashboard](.github/readme-assets/boskalis-dashboard.webp)
 
+*The equipment dashboard, showing the equipment register with each item's maintenance status.*
+
 ![Boskalis Equipment Maintenance Admin](.github/readme-assets/boskalis-admin.webp)
+
+*The admin page, where administrators manage users and their access to the application.*
